@@ -36,6 +36,9 @@ try:
 except Exception:  # Windows be tzdata
     SIANDIEN = (dt.datetime.now(dt.timezone.utc) + dt.timedelta(hours=2)).date()
 
+if os.environ.get("BLOGAS_DATA"):  # tik bandymams: apsimesti, kad šiandien kita diena
+    SIANDIEN = dt.date.fromisoformat(os.environ["BLOGAS_DATA"])
+
 try:
     sys.stdout.reconfigure(encoding="utf-8")
 except Exception:
@@ -52,6 +55,8 @@ SVETAINE = "https://diagnostika24.lt"
 PUSLAPIAI = ["/", "/patikra-pries-pirkima.html", "/atvejai.html"]
 # Puslapiai, kuriuose meniu įterpiamas tarp <!-- MENIU --> ir <!-- /MENIU -->
 MENIU_PUSLAPIAI = ["index.html", "atvejai.html", "patikra-pries-pirkima.html"]
+
+PASKELBTI = set()  # paskelbtų straipsnių adresai (pildoma generuojant)
 
 MENESIAI = ["sausio", "vasario", "kovo", "balandžio", "gegužės", "birželio", "liepos",
             "rugpjūčio", "rugsėjo", "spalio", "lapkričio", "gruodžio"]
@@ -71,6 +76,10 @@ def inline(t):
 
     def nuoroda(m):
         tekstas, url = m.group(1), m.group(2).replace('"', "%22")
+        # Nuoroda į dar nepaskelbtą straipsnį – rodom kaip tekstą, kol jis bus paskelbtas
+        bm = re.match(r"^/blogas/([a-z0-9-]+)\.html", url)
+        if bm and bm.group(1) not in PASKELBTI:
+            return tekstas
         isorine = url.startswith("http") and not url.startswith(SVETAINE)
         extra = ' target="_blank" rel="noopener"' if isorine else ""
         return f'<a href="{url}"{extra}>{tekstas}</a>'
@@ -226,6 +235,8 @@ def generuoti():
     adresai = [s["adresas"] for s in straipsniai]
     if len(adresai) != len(set(adresai)):
         raise SystemExit("Du straipsniai turi tą patį 'adresas'")
+    PASKELBTI.clear()
+    PASKELBTI.update(adresai)
 
     # Išvalom senus sugeneruotus straipsnius (paliekam blogas.css ir kt.)
     os.makedirs(BLOGAS, exist_ok=True)
