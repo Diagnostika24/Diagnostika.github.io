@@ -158,6 +158,9 @@
   .footer-inner { display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 12px; }
   .footer-logo { display: flex; align-items: center; }
   footer p { color: var(--muted); font-size: 13px; }
+  .footer-nav { display: flex; gap: 20px; flex-wrap: wrap; justify-content: center; }
+  .footer-nav a { color: var(--muted); font-size: 13px; text-decoration: none; transition: color 0.2s; }
+  .footer-nav a:hover, .footer-nav a.aktyvus { color: var(--accent); }
 
   @media (max-width: 768px) {
     .nav-links { display: none; }
@@ -544,8 +547,17 @@
 <footer>
   <div class="footer-inner">
     <div class="footer-logo"><img src="logo.svg" alt="Diagnostika24" /></div>
-    <p>© 2026 Diagnostika24. Mobili automobilių diagnostika.</p>
-    <p>Kaunas ir Kauno rajonas</p>
+    <div class="footer-nav">
+      <a href="/#paslaugos">Paslaugos</a>
+      <a href="/#atsiliepimai">Atsiliepimai</a>
+      <a href="/#skaiciuokle">Kainos</a>
+      <a href="/atvejai.html" class="aktyvus">Atvejai</a>
+      <a href="/patikra-pries-pirkima.html">Patikra prieš pirkimą</a>
+      <a href="/blogas/">Blogas</a>
+      <a href="/#zona">Aptarnavimo zona</a>
+      <a href="/#kontaktai">Kontaktai</a>
+    </div>
+    <p>© 2026 Diagnostika24. Kaunas ir Kauno rajonas.</p>
   </div>
 </footer>
 

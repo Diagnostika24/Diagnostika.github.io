@@ -154,6 +154,8 @@ textarea{min-height:110px;resize:vertical}
 .foot .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px}
 .foot a{text-decoration:none}
 .foot a:hover{color:var(--text)}
+.foot-nav{display:flex;flex-wrap:wrap;gap:8px 20px}
+.foot-nav a.aktyvus{color:var(--amber)}
 
 .mobile-call{display:none}
 
@@ -288,8 +290,17 @@ textarea{min-height:110px;resize:vertical}
 
 <footer class="foot">
   <div class="wrap">
-    <span>© Diagnostika24 · Kaunas</span>
-    <span><a href="index.html">Mobili diagnostika</a> · <a href="atvejai.html">Atvejai</a></span>
+    <nav class="foot-nav" aria-label="Svetainės meniu">
+      <a href="/#paslaugos">Paslaugos</a>
+      <a href="/#atsiliepimai">Atsiliepimai</a>
+      <a href="/#skaiciuokle">Kainos</a>
+      <a href="/atvejai.html">Atvejai</a>
+      <a href="/patikra-pries-pirkima.html" class="aktyvus">Patikra prieš pirkimą</a>
+      <a href="/blogas/">Blogas</a>
+      <a href="/#zona">Aptarnavimo zona</a>
+      <a href="/#kontaktai">Kontaktai</a>
+    </nav>
+    <span>© 2026 Diagnostika24 · Kaunas ir Kauno rajonas</span>
   </div>
 </footer>
 
