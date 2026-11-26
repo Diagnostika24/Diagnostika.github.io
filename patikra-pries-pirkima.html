@@ -171,23 +171,32 @@ textarea{min-height:110px;resize:vertical}
 @media (max-width:480px){.steps{grid-template-columns:1fr}.price-line strong{font-size:54px}}
 @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
 </style>
+<link rel="stylesheet" href="/meniu.css">
 </head>
-<body>
+<body class="d24-tarpas">
 
-<nav class="nav">
-  <div class="wrap">
-    <a class="logo" href="index.html"><img src="logo.svg" alt="Diagnostika24"></a>
-    <div class="nav-links">
-      <a href="#ka-tikrinu">Ką tikrinu</a>
-      <a href="#eiga">Eiga</a>
-      <a href="#kaina">Kaina</a>
-      <a href="#duk">D.U.K.</a>
-      <a href="index.html">Diagnostika</a>
+<!-- MENIU -->
+<header class="d24-nav">
+  <div class="d24-nav-inner">
+    <a href="/" class="d24-logo" aria-label="Diagnostika24 – pradžios puslapis"><img src="/logo.svg" alt="Diagnostika24"></a>
+    <div class="d24-links" id="d24-meniu" role="navigation" aria-label="Pagrindinis meniu">
+      <a href="/#paslaugos">Paslaugos</a>
+      <a href="/#atsiliepimai">Atsiliepimai</a>
+      <a href="/#skaiciuokle">Kainos</a>
+      <a href="/atvejai.html">Atvejai</a>
+      <a href="/patikra-pries-pirkima.html">Patikra prieš pirkimą</a>
       <a href="/blogas/">Blogas</a>
+      <a href="/#zona">Aptarnavimo zona</a>
+      <a href="/#kontaktai" class="d24-mob-kontaktai">Susisiekti</a>
     </div>
-    <a class="btn btn-amber btn-sm" href="tel:+37064886734">Skambinti</a>
+    <div class="d24-veiksmai">
+      <a href="/#kontaktai" class="d24-btn d24-btn-pagr">Susisiekti</a>
+      <a href="tel:+37064886734" class="d24-btn d24-btn-tel">📞 Skambinti</a>
+      <button class="d24-burger" type="button" aria-label="Meniu" aria-controls="d24-meniu" aria-expanded="false"><span></span></button>
+    </div>
   </div>
-</nav>
+</header>
+<!-- /MENIU -->
 
 <header class="hero">
   <div class="wrap hero-grid">
@@ -318,5 +327,6 @@ document.getElementById('order-form').addEventListener('submit', async function(
   } catch(err) { msg.textContent = 'Nepavyko išsiųsti. Paskambinkite +370 648 86734.'; }
 });
 </script>
+<script src="/meniu.js" defer></script>
 </body>
 </html>

@@ -50,6 +50,8 @@ SVETAINE = "https://diagnostika24.lt"
 
 # Statiniai puslapiai sitemap'ui
 PUSLAPIAI = ["/", "/patikra-pries-pirkima.html", "/atvejai.html"]
+# Puslapiai, kuriuose meniu įterpiamas tarp <!-- MENIU --> ir <!-- /MENIU -->
+MENIU_PUSLAPIAI = ["index.html", "atvejai.html", "patikra-pries-pirkima.html"]
 
 MENESIAI = ["sausio", "vasario", "kovo", "balandžio", "gegužės", "birželio", "liepos",
             "rugpjūčio", "rugsėjo", "spalio", "lapkričio", "gruodžio"]
@@ -177,9 +179,28 @@ def perkelti_is_eiles():
     return perkelta
 
 
+def meniu():
+    with open(os.path.join(SAKNIS, "_blogas", "meniu.html"), encoding="utf-8-sig") as f:
+        return f.read().strip()
+
+
+def atnaujinti_meniu():
+    """Įrašo bendrą meniu (_blogas/meniu.html) į statinius puslapius."""
+    m = meniu()
+    for p in MENIU_PUSLAPIAI:
+        kel = os.path.join(SAKNIS, p)
+        with open(kel, encoding="utf-8", newline="") as f:
+            t = f.read()
+        naujas, n = re.subn(r"<!-- MENIU -->.*?<!-- /MENIU -->",
+                            lambda _: "<!-- MENIU -->\n" + m + "\n<!-- /MENIU -->", t, count=1, flags=re.S)
+        if n and naujas != t:
+            with open(kel, "w", encoding="utf-8", newline="") as f:
+                f.write(naujas)
+
+
 def sablonas(vardas):
     with open(os.path.join(SABLONAI, vardas), encoding="utf-8") as f:
-        return f.read()
+        return f.read().replace("{{MENIU}}", meniu())
 
 
 def pildyti(t, **kv):
@@ -289,6 +310,7 @@ if __name__ == "__main__":
     os.makedirs(EILE, exist_ok=True)
     os.makedirs(IRASAI, exist_ok=True)
     perkelta = perkelti_is_eiles()
+    atnaujinti_meniu()
     st = generuoti()
     laukia = sorted(f for f in os.listdir(EILE) if f.endswith(".md"))
     print(f"Šiandien: {SIANDIEN}")

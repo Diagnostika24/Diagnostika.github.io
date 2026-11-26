@@ -589,24 +589,32 @@
     .calc-opt, .calc-btn, .service-card { transition: none; }
   }
 </style>
+<link rel="stylesheet" href="/meniu.css">
 </head>
 <body>
 
-<nav>
-  <div class="nav-inner">
-    <a href="#" class="logo" aria-label="Diagnostika24 – pradžios puslapis"><img src="logo.svg" alt="Diagnostika24" /></a>
-    <div class="nav-links">
-      <a href="#paslaugos">Paslaugos</a>
-      <a href="#atsiliepimai">Atsiliepimai</a>
-      <a href="#skaiciuokle">Kainos</a>
-      <a href="atvejai.html">Atvejai</a>
-      <a href="patikra-pries-pirkima.html">Patikra prieš pirkimą</a>
-      <a href="#zona">Aptarnavimo zona</a>
-      <a href="#kontaktai" class="nav-cta">Susisiekti</a>
-      <a href="tel:+37064886734" class="nav-cta" style="margin-left:8px; background:var(--accent2) !important;">Skambinti</a>
+<!-- MENIU -->
+<header class="d24-nav">
+  <div class="d24-nav-inner">
+    <a href="/" class="d24-logo" aria-label="Diagnostika24 – pradžios puslapis"><img src="/logo.svg" alt="Diagnostika24"></a>
+    <div class="d24-links" id="d24-meniu" role="navigation" aria-label="Pagrindinis meniu">
+      <a href="/#paslaugos">Paslaugos</a>
+      <a href="/#atsiliepimai">Atsiliepimai</a>
+      <a href="/#skaiciuokle">Kainos</a>
+      <a href="/atvejai.html">Atvejai</a>
+      <a href="/patikra-pries-pirkima.html">Patikra prieš pirkimą</a>
+      <a href="/blogas/">Blogas</a>
+      <a href="/#zona">Aptarnavimo zona</a>
+      <a href="/#kontaktai" class="d24-mob-kontaktai">Susisiekti</a>
+    </div>
+    <div class="d24-veiksmai">
+      <a href="/#kontaktai" class="d24-btn d24-btn-pagr">Susisiekti</a>
+      <a href="tel:+37064886734" class="d24-btn d24-btn-tel">📞 Skambinti</a>
+      <button class="d24-burger" type="button" aria-label="Meniu" aria-controls="d24-meniu" aria-expanded="false"><span></span></button>
     </div>
   </div>
-</nav>
+</header>
+<!-- /MENIU -->
 
 <section class="hero">
   <div class="hero-bg"></div>
@@ -1348,7 +1356,7 @@ document.querySelectorAll('.service-card, .step, .contact-item, .rev-card').forE
   // Visi skambučiai ir SMS puslapyje — į Google Analytics
   document.querySelectorAll('a[href^="tel:"]').forEach(function (a) {
     a.addEventListener('click', function () {
-      if (window.gtag) gtag('event', 'skambutis', { vieta: a.closest('.mobile-bar') ? 'mobili_juosta' : (a.closest('nav') ? 'meniu' : 'puslapis') });
+      if (window.gtag) gtag('event', 'skambutis', { vieta: a.closest('.mobile-bar') ? 'mobili_juosta' : (a.closest('nav, .d24-nav') ? 'meniu' : 'puslapis') });
     });
   });
   document.querySelectorAll('a[href^="sms:"]').forEach(function (a) {
@@ -1358,5 +1366,6 @@ document.querySelectorAll('.service-card, .step, .contact-item, .rev-card').forE
   });
 })();
 </script>
+<script src="/meniu.js" defer></script>
 </body>
 </html>

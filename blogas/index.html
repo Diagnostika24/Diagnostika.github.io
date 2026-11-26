@@ -27,23 +27,31 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@400;600;700;800;900&family=Barlow:wght@300;400;500;600&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="/blogas/blogas.css">
+<link rel="stylesheet" href="/meniu.css">
+<script src="/meniu.js" defer></script>
 </head>
 <body>
 
-<nav class="top">
-  <div class="nav-inner">
-    <a href="/" class="logo" aria-label="Diagnostika24 – pradžios puslapis"><img src="/logo.svg" alt="Diagnostika24"></a>
-    <div class="nav-links">
+<header class="d24-nav">
+  <div class="d24-nav-inner">
+    <a href="/" class="d24-logo" aria-label="Diagnostika24 – pradžios puslapis"><img src="/logo.svg" alt="Diagnostika24"></a>
+    <div class="d24-links" id="d24-meniu" role="navigation" aria-label="Pagrindinis meniu">
       <a href="/#paslaugos">Paslaugos</a>
+      <a href="/#atsiliepimai">Atsiliepimai</a>
       <a href="/#skaiciuokle">Kainos</a>
       <a href="/atvejai.html">Atvejai</a>
       <a href="/patikra-pries-pirkima.html">Patikra prieš pirkimą</a>
-      <a href="/blogas/" class="aktyvus">Blogas</a>
-      <a href="/#kontaktai" class="nav-cta">Susisiekti</a>
+      <a href="/blogas/">Blogas</a>
+      <a href="/#zona">Aptarnavimo zona</a>
+      <a href="/#kontaktai" class="d24-mob-kontaktai">Susisiekti</a>
     </div>
-    <a href="tel:+37064886734" class="nav-tel">📞 Skambinti</a>
+    <div class="d24-veiksmai">
+      <a href="/#kontaktai" class="d24-btn d24-btn-pagr">Susisiekti</a>
+      <a href="tel:+37064886734" class="d24-btn d24-btn-tel">📞 Skambinti</a>
+      <button class="d24-burger" type="button" aria-label="Meniu" aria-controls="d24-meniu" aria-expanded="false"><span></span></button>
+    </div>
   </div>
-</nav>
+</header>
 
 <header class="page-hero">
   <div class="page-hero-grid"></div>
