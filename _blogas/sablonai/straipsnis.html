@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="lt">
+<head>
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-3G7463WPL1"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-3G7463WPL1');
+</script>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>{{PAVADINIMAS}} | Diagnostika24</title>
+<meta name="description" content="{{APRASYMAS}}">
+<meta name="robots" content="index, follow">
+<link rel="canonical" href="{{URL}}">
+<meta property="og:type" content="article">
+<meta property="og:locale" content="lt_LT">
+<meta property="og:site_name" content="Diagnostika24">
+<meta property="og:title" content="{{PAVADINIMAS}}">
+<meta property="og:description" content="{{APRASYMAS}}">
+<meta property="og:url" content="{{URL}}">
+<meta property="og:image" content="https://diagnostika24.lt/og-image.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="article:published_time" content="{{DATA_ISO}}">
+<link rel="icon" type="image/svg+xml" href="/logo.svg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@400;600;700;800;900&family=Barlow:wght@300;400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/blogas/blogas.css">
+<script type="application/ld+json">
+{{SCHEMA}}
+</script>
+<script type="application/ld+json">
+{{TRUPINIAI}}
+</script>
+</head>
+<body>
+
+<nav class="top">
+  <div class="nav-inner">
+    <a href="/" class="logo" aria-label="Diagnostika24 – pradžios puslapis"><img src="/logo.svg" alt="Diagnostika24"></a>
+    <div class="nav-links">
+      <a href="/#paslaugos">Paslaugos</a>
+      <a href="/#skaiciuokle">Kainos</a>
+      <a href="/atvejai.html">Atvejai</a>
+      <a href="/patikra-pries-pirkima.html">Patikra prieš pirkimą</a>
+      <a href="/blogas/" class="aktyvus">Blogas</a>
+      <a href="/#kontaktai" class="nav-cta">Susisiekti</a>
+    </div>
+    <a href="tel:+37064886734" class="nav-tel">📞 Skambinti</a>
+  </div>
+</nav>
+
+<header class="page-hero">
+  <div class="page-hero-grid"></div>
+  <div class="page-hero-content">
+    <div class="section-label"><a href="/blogas/">Blogas</a> · {{TEMA}}</div>
+    <h1>{{PAVADINIMAS}}</h1>
+    <p class="page-hero-sub">{{APRASYMAS}}</p>
+    <div class="straipsnio-meta">
+      <span><time datetime="{{DATA_ISO}}">{{DATA}}</time></span>
+      <span>{{MIN}} min. skaitymo</span>
+      <span>Diagnostika24</span>
+    </div>
+  </div>
+</header>
+
+<main class="page-content">
+  <article class="straipsnis">
+    {{TURINYS}}
+    <div class="tekstas">
+{{TEKSTAS}}
+    </div>
+  </article>
+
+  <section class="cta-section">
+    <h2>Reikia diagnostikos?</h2>
+    <p>Atvykstu pas jus Kaune ir Kauno rajone su profesionalia diagnostikos įranga. Kompiuterinė diagnostika – nuo 30 €.</p>
+    <div class="cta-mygtukai">
+      <a href="tel:+37064886734" class="btn-primary" data-ivykis="skambutis">📞 Skambinti</a>
+      <a href="sms:+37064886734" class="btn-secondary" data-ivykis="sms">💬 Rašyti SMS</a>
+      <a href="/#skaiciuokle" class="btn-secondary">Skaičiuoti kainą</a>
+    </div>
+  </section>
+
+  {{KITI}}
+</main>
+
+<footer>
+  <div class="footer-inner">
+    <a href="/" class="footer-logo"><img src="/logo.svg" alt="Diagnostika24"></a>
+    <p>© 2026 Diagnostika24. Mobili automobilių diagnostika.</p>
+    <p><a href="/blogas/">Blogas</a> · Kaunas ir Kauno rajonas</p>
+  </div>
+</footer>
+
+<script>
+document.querySelectorAll('[data-ivykis]').forEach(function (a) {
+  a.addEventListener('click', function () {
+    if (window.gtag) gtag('event', a.dataset.ivykis, { vieta: 'blogas' });
+  });
+});
+</script>
+</body>
+</html>
