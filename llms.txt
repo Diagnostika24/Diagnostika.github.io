@@ -1,0 +1,30 @@
+# Diagnostika24
+
+> Mobili automobilių kompiuterinė diagnostika Kaune ir Kauno rajone. Meistras atvyksta pas klientą (namuose, darbe, aikštelėje) su profesionalia OBD įranga: nuskaito ir ištrina klaidas, analizuoja gyvus duomenis, nustato gedimo priežastį ir paaiškina, ką daryti toliau.
+
+Mobile car diagnostics in Kaunas, Lithuania. The technician comes to the car with professional OBD equipment. Service in Lithuanian; site in Lithuanian.
+
+## Pagrindiniai faktai
+
+- Aptarnavimo zona: visas Kauno miestas ir Kauno rajonas, 35 km spinduliu nuo Kauno centro.
+- Darbo laikas: kasdien 08:00–24:00, įskaitant savaitgalius; naktį (00:00–08:00) – iš anksto suderinus telefonu.
+- Telefonas / WhatsApp / Viber / SMS: +370 648 86734
+- El. paštas: diagx352@gmail.com
+- Kainos (galutinė kaina suderinama prieš darbą):
+  - Pilna OBD diagnostika (visi blokai: variklis, pavarų dėžė, ABS, oro pagalvės): 30 €
+  - Klaidų nuskaitymas ir trynimas: 25 €
+  - Gedimo priežasties paieška (gyvų duomenų analizė): 40 €
+  - Adaptacija arba kalibravimas po remonto: 35 €
+  - Techninės apžiūros paruošimas: 30 €
+  - Kompiuterinė patikra prieš pirkimą (tik OBD): 45 €
+  - Pilna automobilio patikra prieš pirkimą (kompiuterinė diagnostika, ridos sutikrinimas, dažų storis, bandomasis važiavimas, išvada raštu tą pačią dieną): 99 € fiksuota kaina Kaune ir Kauno rajone
+  - Akumuliatoriaus ir krovimo sistemos patikra: 20 €
+- Atvykimo mokestis: Dainavos mikrorajone 0 €, kitur Kauno mieste 10 €, Kauno rajone iki 20 km 20 €, 20–35 km nuo Kauno centro 30 €.
+- Vakare (20:00–24:00) ir savaitgalį: +5 €.
+
+## Puslapiai
+
+- [Pagrindinis puslapis](https://diagnostika24.lt/): paslaugos, kainų skaičiuoklė, aptarnavimo zona, užsakymo forma
+- [Automobilio patikra prieš pirkimą](https://diagnostika24.lt/patikra-pries-pirkima.html): atvykstama pas pardavėją Kaune ir Kauno rajone
+- [Realūs diagnostikos atvejai](https://diagnostika24.lt/atvejai.html): kokie gedimai rasti ir kaip išspręsti
+- [Blogas](https://diagnostika24.lt/blogas/): patarimai apie automobilių gedimus ir klaidų kodus
