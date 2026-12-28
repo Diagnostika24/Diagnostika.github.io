@@ -12,11 +12,11 @@ Pažymėk `[x]`, kai straipsnis parašytas (įrašyk adresą). Naujas temas imk 
 - [x] Dega ABS lemputė – `dega-abs-lempute` (2027-01-05)
 - [x] Dingsta trauka / avarinis režimas – `dingsta-trauka-limp-mode` (2027-01-12)
 - [x] Neįprasti atvejai iš praktikos – `neiprasti-atvejai` (2027-01-19)
+- [x] Starteris nesuka – `starteris-nesuka` (2027-01-26)
+- [x] Variklis dreba / nedirba vienas cilindras – `variklis-dreba-nedirba-cilindras` (2027-02-02)
+- [x] AdBlue ir NOx klaidos – `adblue-nox-klaida` (2027-02-09)
 
 ## Laukia (idėjos iš lentelės)
-- [ ] Variklis dreba / nedirba vienas cilindras: purkštukai, uždegimo ritės, žvakės (labai dažna)
-- [ ] Starteris nesuka: akumuliatorius, starteris, rėlė, valdymo blokai (SAM, BSI), vairo užraktas
-- [ ] AdBlue ir NOx klaidos: kodėl užsidega ir ar galima važiuoti
 - [ ] Oro srauto matuoklis (MAF): požymiai ir ar valyti, ar keisti
 - [ ] Pavarų dėžė smūgiuoja ar keistai perjungia: kada padeda adaptacija
 - [ ] Hibridai: raudonas šauktukas, HV baterija (Toyota Prius, Yaris, Lexus)
@@ -27,3 +27,7 @@ Pažymėk `[x]`, kai straipsnis parašytas (įrašyk adresą). Naujas temas imk 
 - [ ] Parkavimo davikliai ir oro pagalvės lemputė po remonto
 - [ ] Ką daro diagnostikos įranga, ko negali pigus OBD skaitytuvas
 - [ ] Prieš techninę apžiūrą: kokios lemputės ir klaidos trukdo
+- [ ] Žemas kuro slėgis (P0087): kuro filtras, siurblys, slėgio reguliatorius, purkštukai (kartojasi dažnai)
+- [ ] Pneumatinė pakaba: susėdęs automobilis, aukščio davikliai, kalibravimas po remonto (BMW E61, Audi A7, Mercedes)
+- [ ] Katalizatorius: užsikimšęs ar perkaitęs, benzino kvapas, dūmingumas (Golf 5, Saab 9-3, Opel Vivaro)
+- [ ] Klaidos po avarijos ar kėbulo remonto: oro pagalvės, laidai, ventiliatorius, hibrido izoliacija
