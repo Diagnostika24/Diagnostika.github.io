@@ -516,6 +516,8 @@
   }
   /* Formspree biblioteka būseną pažymi data-fs-active; be šios eilutės žinutė lieka paslėpta */
   [data-fs-success][data-fs-active], [data-fs-error][data-fs-active] { display: block !important; }
+[data-fs-success][data-fs-active] ~ form { display: none; }
+@media (min-width: 901px) { .contact-wrap > [data-fs-error][data-fs-active] { grid-column: 1 / -1; order: -1; } }
 </style>
 <link rel="stylesheet" href="/meniu.css">
 </head>
