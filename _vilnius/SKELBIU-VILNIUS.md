@@ -1,6 +1,6 @@
 # Skelbiu.lt – vienas bendras skelbimas Kaunui ir Vilniui
 
-**Atlikta 2026-12-29:** pavadinimas ir aprašymas pakeisti, papildomi miestai – Vilnius, Vilniaus r., Kauno r. Liko pakeisti nuotraukas.
+**Atlikta 2026-12-29:** pavadinimas ir aprašymas pakeisti, papildomi miestai – Vilnius, Vilniaus r., Kauno r. Nuotraukos lieka tos pačios (Ovidijaus sprendimas).
 
 Naujo skelbimo nekuriam. Redaguojam esamą Kauno skelbimą ([ID 79609222](https://www.skelbiu.lt/skelbimai/79609222.html)): Kaunas lieka pirmas, Vilnius pridedamas. Taip lieka skelbimo istorija, peržiūros ir nuoroda.
 
@@ -78,10 +78,7 @@ Kas pakeista, palyginti su dabartiniu tekstu:
 
 ## Nuotraukos
 
-- Pirmoje nuotraukoje parašyta „DIAGNOSTTIKA“: pakeisk ją tikra darbo nuotrauka.
-- 4, 5 ir 6 nuotraukose yra kitas numeris: išimk arba pakeisk.
-- Nuotraukos su užrašu „Kaune“ bendram skelbimui netinka. Naudok savo darytas, be teksto (5.1.10).
-- Neturi matytis valstybinių numerių, VIN, veidų ir adresų.
+Nekeičiamos, lieka esamos.
 
 ## Po pakeitimo
 
