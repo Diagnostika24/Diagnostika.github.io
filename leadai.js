@@ -18,8 +18,10 @@
     });
     var gotcha = f.elements._gotcha;
     if (gotcha) d.append('hp', gotcha.value);
+    // Pirma fetch: reklamų blokatoriai sustabdo sendBeacon. Jei fetch nepavyksta – bandomas sendBeacon (dublikatus lapas atmeta)
+    var atsarga = function () { try { navigator.sendBeacon(URL, d); } catch (_) {} };
     try {
-      if (!(navigator.sendBeacon && navigator.sendBeacon(URL, d))) fetch(URL, { method: 'POST', body: d, mode: 'no-cors', keepalive: true });
-    } catch (_) {}
+      fetch(URL, { method: 'POST', body: d, mode: 'no-cors', credentials: 'omit', keepalive: true }).catch(atsarga);
+    } catch (_) { atsarga(); }
   }, true);
 })();
