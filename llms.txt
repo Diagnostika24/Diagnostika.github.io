@@ -22,9 +22,17 @@ Mobile car diagnostics in Kaunas, Lithuania. The technician comes to the car wit
 - Atvykimo mokestis: Dainavos mikrorajone 0 €, kitur Kauno mieste 10 €, Kauno rajone iki 20 km 20 €, 20–35 km nuo Kauno centro 30 €.
 - Vakare (20:00–24:00) ir savaitgalį: +5 €.
 
+## Vilnius
+
+- Vilniuje dirba Diagnostika24 Vilniaus komanda: visas Vilniaus miestas ir Vilniaus rajonas iki 30 km nuo miesto.
+- Paslaugos: mobili kompiuterinė diagnostika, trumpa (kompiuterinė) ir pilna patikra prieš pirkimą, DPF regeneracija, kalibravimas ir adaptacijos, hibridai ir elektromobiliai.
+- Darbo laikas ir telefonas tokie patys kaip Kaune.
+- Kainos: TODO (aukščiau nurodytos kainos galioja Kaune ir Kauno rajone). Atvykimas skaičiuojamas pagal kelionės laiką, visa suma suderinama telefonu prieš atvykstant.
+
 ## Puslapiai
 
 - [Pagrindinis puslapis](https://diagnostika24.lt/): paslaugos, kainų skaičiuoklė, aptarnavimo zona, užsakymo forma
 - [Automobilio patikra prieš pirkimą](https://diagnostika24.lt/patikra-pries-pirkima.html): atvykstama pas pardavėją Kaune ir Kauno rajone
+- [Diagnostika Vilniuje](https://diagnostika24.lt/vilnius/): mobili diagnostika ir patikra prieš pirkimą Vilniuje ir Vilniaus rajone
 - [Realūs diagnostikos atvejai](https://diagnostika24.lt/atvejai.html): kokie gedimai rasti ir kaip išspręsti
 - [Blogas](https://diagnostika24.lt/blogas/): patarimai apie automobilių gedimus ir klaidų kodus
