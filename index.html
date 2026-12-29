@@ -596,6 +596,8 @@
     html { scroll-behavior: auto; }
     .calc-opt, .calc-btn, .service-card { transition: none; }
   }
+/* Formspree biblioteka būseną pažymi data-fs-active; be šios eilutės žinutė lieka paslėpta */
+[data-fs-success][data-fs-active], [data-fs-error][data-fs-active] { display: block !important; }
 </style>
 <link rel="stylesheet" href="/meniu.css">
 </head>

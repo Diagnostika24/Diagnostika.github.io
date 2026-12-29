@@ -63,7 +63,7 @@ Kainos Vilniuje ir Vilniaus rajone iki 30 km nuo miesto
 Diagnostika 35 € (savaitgaliais ir po 20:00 – 40 €)
 Kompiuterinė patikra prieš perkant 50 €
 Pilna patikra prieš perkant 99 €: kėbulas, važiuoklė, bandomasis važiavimas ir išvada raštu
-Atvykimas pagal kelionės laiką, 35 €/val.
+Atvykimas: mieste 10 €, rajone iki 20 km 25 €, 20–30 km 35 €
 
 Galutinę kainą visada suderiname telefonu prieš atvykdami. Atsiskaitymas vietoje.
 ```
