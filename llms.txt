@@ -27,7 +27,7 @@ Mobile car diagnostics in Kaunas, Lithuania. The technician comes to the car wit
 - Vilniuje dirba Diagnostika24 Vilniaus komanda: visas Vilniaus miestas ir Vilniaus rajonas iki 30 km nuo miesto.
 - Paslaugos: mobili kompiuterinė diagnostika, trumpa (kompiuterinė) ir pilna patikra prieš pirkimą, DPF regeneracija, kalibravimas ir adaptacijos, hibridai ir elektromobiliai.
 - Darbo laikas ir telefonas tokie patys kaip Kaune.
-- Kainos: TODO (aukščiau nurodytos kainos galioja Kaune ir Kauno rajone). Atvykimas skaičiuojamas pagal kelionės laiką, visa suma suderinama telefonu prieš atvykstant.
+- Kainos Vilniuje: pilna OBD diagnostika 35 €, klaidų nuskaitymas ir trynimas 30 €, gedimo priežasties paieška 45 €, adaptacija arba kalibravimas 40 €, techninės apžiūros paruošimas 35 €, akumuliatoriaus tikrinimas 25 €, trumpa patikra prieš pirkimą 50 €, pilna patikra 99 €. Vakare nuo 20:00 arba savaitgalį +5 €, naktį +15 €. Atvykimas pagal kelionės laiką, 35 €/val.: mieste 10 €, rajone iki 20 km 25 €, 20–30 km 35 €. Kainos skaičiuoklė yra Vilniaus puslapyje. Aukščiau nurodytos kainos galioja Kaune ir Kauno rajone. Visa suma suderinama telefonu prieš atvykstant.
 
 ## Puslapiai
 

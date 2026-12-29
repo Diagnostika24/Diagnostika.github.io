@@ -1,190 +1,90 @@
-# Skelbiu.lt – Vilniaus skelbimai
+# Skelbiu.lt – vienas bendras skelbimas Kaunui ir Vilniui
 
-Du skelbimai, kiekvienam po du tekstus. Vienu metu veikia vienas tekstas kiekviename skelbime. Kauno skelbimo neliesti.
+Naujo skelbimo nekuriam. Redaguojam esamą Kauno skelbimą ([ID 79609222](https://www.skelbiu.lt/skelbimai/79609222.html)): Kaunas lieka pirmas, Vilnius pridedamas. Taip lieka skelbimo istorija, peržiūros ir nuoroda.
 
-Repo yra viešas, todėl čia nėra jokių vidinių susitarimų.
+## Prieš keičiant
 
-## Prieš dedant
+1. Nukopijuok dabartinį pavadinimą ir tekstą į atskirą failą, kad galėtum grąžinti.
+2. Palauk, kol `https://diagnostika24.lt/vilnius/` veiks internete.
+3. Paskambink Skelbiu pagalbai: +370 680 55000 (I–V 8:20–17:00, VI–VII 9:00–15:00). Klausimas: „Paslaugą teikiu ir Kaune, ir Vilniuje. Ar viename skelbime galiu nurodyti abu miestus?“ Taisyklių 5.1.15 punktas draudžia klaidinti dėl miesto, todėl geriau turėti jų atsakymą.
 
-1. **Paskambink Skelbiu pagalbai:** +370 680 55000 (I–V 8:20–17:00, VI–VII 9:00–15:00). Klausimas: „Kaune turiu mobilios diagnostikos skelbimą. Ar iš tos pačios paskyros galiu dėti atskirą skelbimą Vilniuje?“ Taisyklių 5.1.5 punktas tą pačią paslaugą leidžia skelbti tik viename skelbime, todėl atsakymo reikia prieš dedant. Jei atsakys „ne“, skelbimų nedėk, rasime kitą būdą.
-2. Palauk, kol `https://diagnostika24.lt/vilnius/` veiks internete. Skelbimai veda į jį.
-3. Užpildyk kainas (TODO).
+## Laukeliai
 
-## Laukeliai abiem skelbimams
-
-| Laukelis | Ką įrašyti |
+| Laukelis | Ką daryti |
 |---|---|
-| Kategorija | Transportas → Paslaugos → Kita |
-| Miestas | Vilnius. Jei forma leidžia pridėti rajoną – ir Vilniaus r. Kauno nežymėti |
-| Telefonas | +370 648 86734 |
-| Svetainė | https://diagnostika24.lt/vilnius/ |
-| Raktažodžiai, jei forma jų prašo | diagnostika, autodiagnostika, kompiuterinė diagnostika, OBD, DPF, patikra prieš pirkimą |
+| Kategorija | nekeisti (Transportas → Paslaugos → Kita) |
+| Miestas | palikti Kaunas ir Kauno r., pridėti Vilnius ir Vilniaus r. Jei forma dviejų miestų neleidžia, palikti Kauną |
+| Kaina | nekeisti |
+| Telefonas | nekeisti (+370 648 86734) |
+| Svetainė | nekeisti (diagnostika24.lt), joje yra nuoroda į Vilnių |
 
-Telefono ir nuorodos į tekstą nerašyk: kontaktus Skelbiu leidžia tik jiems skirtuose laukeliuose (5.1.16). Į pavadinimą nerašyk įmonės vardo ar svetainės adreso (5.1.17).
-
----
-
-## 1 skelbimas: diagnostika
-
-**Kaina:** TODO € (pilna OBD diagnostika)
-
-### Tekstas A
-
-Pavadinimas (50 ženklų):
+## Pavadinimas (46 ženklai)
 
 ```
-Mobili automobilių diagnostika Vilniuje, atvykstam
+24/7 mobili auto diagnostika Kaune ir Vilniuje
 ```
 
-Aprašymas:
+## Aprašymas
 
 ```
-Dega lemputė, automobilis nesikuria arba nebetraukia? Atvykstame su įranga ir gedimo ieškome vietoje: kieme, prie daugiaaukščio, požeminėje aikštelėje ar prie darbo.
+Mobili automobilių diagnostika Kaune ir Vilniuje. Atvykstame su profesionalia įranga į jums patogią vietą: prie namų, darbo, garažo ar į stovėjimo aikštelę. Atvykstame ir tada, kai automobilis visai nevažiuoja.
 
-Kaip dirbame
-1. Paskambinate ir pasakote, koks automobilis ir kas nutiko.
-2. Sutariame laiką ir kainą kartu su atvykimu.
-3. Vietoje nuskaitome visus valdymo blokus ir peržiūrime gyvus duomenis.
-4. Paaiškiname, kas sugedo ir ką taisyti pirmiausia.
+Google įvertinimas 5,0, visi atsiliepimai matomi Google paieškoje.
 
-Ką dar padarome vietoje
-- ištriname klaidas, likusias po remonto
-- atliekame priverstinę DPF regeneraciją, jei filtro būklė leidžia
-- sukalibruojame jutiklius, atliekame adaptacijas
-- patikriname akumuliatorių ir krovimą
+Kada dirbame
+Kasdien 08:00–24:00, įskaitant savaitgalius ir šventes. Naktį iš anksto suderinus telefonu.
 
-Dirbame ir su hibridais bei elektromobiliais. Jei reikia keltuvo ar detalių, tiesiai pasakome, ką taisyti servise.
+Kuo padedame
+- dega „Check Engine“, avarinis režimas, dingsta trauka
+- neužsiveda, dreba variklis, mirksi ABS ar oro pagalvės lemputė
+- reikia išsiaiškinti gedimą prieš važiuojant į servisą
+- reikia patikrinti automobilį prieš perkant
 
-Kur: visas Vilnius ir Vilniaus rajonas iki 30 km nuo miesto.
-Kada: kasdien 08:00–24:00, naktį iš anksto suderinus.
-Atvykimas skaičiuojamas pagal kelionės laiką, visą sumą žinote prieš mums išvykstant.
+Ką atliekame
+- klaidų nuskaitymas ir trynimas, visi valdymo blokai, ne tik variklis
+- gyvų duomenų analizė: purkštukai, turbina, kuro sistema, lambda
+- gedimo priežasties paieška, kai klaidos kodas nerodo tikrosios problemos
+- DPF priverstinė regeneracija, EGR diagnostika
+- adaptacijos ir kalibravimas po remonto
+- servisinių intervalų atstatymas
+- akumuliatoriaus ir krovimo sistemos patikra
+- techninės apžiūros paruošimas
+- patikra prieš perkant naudotą automobilį
+
+Aptarnaujame visų markių automobilius. Dėl gilesnių gamintojo funkcijų (kodavimai, blokų pririšimai) parašykite markę ir modelį.
+
+Kainos Kaune ir Kauno rajone
+Diagnostika 30 € (savaitgaliais ir po 20:00 – 40 €)
+Kompiuterinė patikra prieš perkant 45 €
+Priešžieminė patikra nuo 30 €: akumuliatorius, klaidų skaitymas, detali ataskaita
+Atvykimas: Dainavos mikrorajone nemokamai, kitur Kaune 10 €, rajone iki 20 km (Garliava, Domeikava, Ringaudai, Raudondvaris) 20 €, toliau (Jonava, Karmėlava, Babtai) nuo 30 €
+
+Kainos Vilniuje ir Vilniaus rajone iki 30 km nuo miesto
+Diagnostika 35 € (savaitgaliais ir po 20:00 – 40 €)
+Kompiuterinė patikra prieš perkant 50 €
+Pilna patikra prieš perkant 99 €: kėbulas, važiuoklė, bandomasis važiavimas ir išvada raštu
+Atvykimas pagal kelionės laiką, 35 €/val.
+
+Galutinę kainą visada suderiname telefonu prieš atvykdami. Atsiskaitymas vietoje.
 ```
 
-### Tekstas B
+Kas pakeista, palyginti su dabartiniu tekstu:
 
-Pavadinimas (33 ženklai):
-
-```
-Auto diagnostika į namus Vilniuje
-```
-
-Aprašymas:
-
-```
-Prieš perkant detales verta žinoti, kas iš tikrųjų sugedo. Atvažiuojame pas jus, prijungiame diagnostikos įrangą ir ieškome priežasties, o ne tik perskaitome klaidos kodą.
-
-Dažniausiai mus kviečia, kai
-- užsidega „Check Engine“, ABS ar oro pagalvės lemputė
-- automobilis pereina į avarinį režimą
-- pakeitus akumuliatorių ar detalę kažkas nustoja veikti
-- variklis dreba, gęsta arba nesikuria
-- artėja techninė apžiūra
-
-Vizitas dažniausiai trunka 30–60 minučių. Iš jūsų reikia raktelio ir priėjimo prie automobilio. Jei jis požeminėje aikštelėje, pasirūpinkite, kad galėtume įvažiuoti.
-
-Po vizito žinosite, kas sugedo, ar galima važiuoti toliau ir nuo ko pradėti remontą.
-
-Važiuojame po visą Vilnių ir Vilniaus rajoną iki 30 km nuo miesto. Dirbame kasdien nuo 08:00 iki 24:00, naktį – iš anksto susitarus. Kelionę skaičiuojame pagal laiką, galutinę sumą sutariame telefonu.
-```
-
----
-
-## 2 skelbimas: patikra prieš pirkimą
-
-**Kaina:** TODO € (pilna patikra). Skelbiu leidžia tik vieną kainą (5.1.8), todėl trumpos patikros kainos į skelbimą nerašom.
-
-### Tekstas A
-
-Pavadinimas (42 ženklai):
-
-```
-Automobilio patikra prieš pirkimą Vilniuje
-```
-
-Aprašymas:
-
-```
-Radote automobilį, bet nežinote, ar pardavėjas pasakė viską? Nuvykstame, patikriname ir pasakome, ar automobilis vertas prašomos sumos.
-
-Ką tikriname
-- visų valdymo blokų klaidas, tarp jų ir neseniai ištrintas
-- ar rida sutampa skirtinguose blokuose
-- dažų storį, koroziją, remonto po avarijos žymes
-- pakabą, stabdžius, padangas, nuotėkius
-- kaip automobilis elgiasi važiuojant
-
-Tą pačią dieną gaunate išvadą raštu su nuotraukomis.
-
-Jums vykti nebūtina: su pardavėju laiką suderiname patys. Jei norite dalyvauti, prašom.
-
-Dar tik renkatės iš kelių automobilių? Galime atlikti trumpą kompiuterinę patikrą, ji pigesnė. Kaina skelbime nurodyta už pilną.
-
-Atvykstame visame Vilniuje, į Gariūnus, pardavimo aikšteles ir Vilniaus rajoną iki 30 km nuo miesto. Kasdien 08:00–24:00. Atvykimas skaičiuojamas pagal kelionės laiką.
-```
-
-### Tekstas B
-
-Pavadinimas (45 ženklai):
-
-```
-Auto patikra pas pardavėją Vilniuje su išvada
-```
-
-Aprašymas:
-
-```
-Gedimų skelbimuose niekas nerašo. Atsiųskite nuorodą: nuvažiuosime pas pardavėją, apžiūrėsime automobilį, o jūs tą pačią dieną turėsite išvadą raštu.
-
-Išvadoje rasite
-- ką rodo variklio, pavarų dėžės, ABS, oro pagalvių ir kiti blokai
-- ar klaidos nebuvo ištrintos prieš pat apžiūrą
-- ar ridos įrašai blokuose sutampa
-- kurios kėbulo detalės perdažytos
-- pakabos, stabdžių ir padangų būklę
-- pastabas po bandomojo važiavimo
-- numatomas remonto išlaidas ir nuotraukas
-
-Su tokiu sąrašu lengviau derėtis arba laiku atsisakyti.
-
-Tikriname benzininius, dyzelinius, hibridus ir elektromobilius. Patikra trunka apie valandą.
-
-Vieta: Vilnius ir Vilniaus rajonas iki 30 km nuo miesto, taip pat Gariūnai ir aikštelės. Laikas: kasdien nuo 08:00 iki 24:00. Kelionės kaina priklauso nuo laiko, ją pasakome iš anksto.
-```
-
----
+- pridėtas Vilnius su savo kainomis, Kauno kainos ir paslaugos tos pačios;
+- „atvykstu“ pakeista į „atvykstame“, nes Vilniuje važiuoja komanda;
+- antraštės nebe didžiosiomis raidėmis (5.1.13), telefonas ir svetainės adresas iš teksto išimti, jie lieka savo laukeliuose (5.1.16).
 
 ## Nuotraukos
 
-Naudojam tavo darytas darbų nuotraukas, 5–8 kiekvienam skelbimui.
+- Pirmoje nuotraukoje parašyta „DIAGNOSTTIKA“: pakeisk ją tikra darbo nuotrauka.
+- 4, 5 ir 6 nuotraukose yra kitas numeris: išimk arba pakeisk.
+- Nuotraukos su užrašu „Kaune“ bendram skelbimui netinka. Naudok savo darytas, be teksto (5.1.10).
+- Neturi matytis valstybinių numerių, VIN, veidų ir adresų.
 
-| Eilė | Diagnostika | Patikra prieš pirkimą |
-|---|---|---|
-| 1 (pagrindinė) | įranga prijungta prie automobilio, matosi ekranas | dažų storio matuoklis ant kėbulo |
-| 2 | ekranas su klaidų sąrašu | ekranas su ridos arba blokų duomenimis |
-| 3 | darbas kieme ar aikštelėje | ratas, stabdžiai arba dugnas iš arti |
-| 4 | gyvi duomenys ekrane | išvados pavyzdys be kliento duomenų |
-| 5 | akumuliatoriaus tikrinimas | automobilis lauke, bendras vaizdas |
+## Po pakeitimo
 
-Prieš įkeldamas patikrink:
+- Kasdienė atnaujinimo užduotis veiks toliau, jos keisti nereikia.
+- Klausk skambinančio, iš kurio miesto ir kur rado, ir pasižymėk.
+- Jei per 2 savaites skambučių iš Kauno pastebimai sumažėja, grąžink seną pavadinimą ir tekstą.
 
-- nėra užrašų ir telefono numerio (5.1.10); savo logotipas leidžiamas;
-- nesimato valstybinių numerių, VIN, veidų ir adreso;
-- niekur neparašyta „Kaune“;
-- abiem skelbimams pirmos nuotraukos skirtingos.
-
-Kauno skelbimo nuotraukos netinka: ant jų užrašai, miestas „Kaune“, o trijose – kitas telefono numeris.
-
-## Kada atnaujinti
-
-- **Kasdien:** nemokamas atnaujinimas. Jį jau spaudžia esama užduotis (apie 7:40); pirmą rytą patikrinti, ar atnaujino ir Vilniaus skelbimus.
-- **Kas 2–3 savaites:** tekstą A pakeisk į B tame pačiame skelbime. Naujo skelbimo nekurk. Paslaugos nekeisk, tik tekstą ir pavadinimą (5.1.6).
-- **Po 60 dienų** skelbimas baigiasi, jį reikia pratęsti.
-- **Žvaigždutės** (1,99 € už dieną) iškelia aukščiau visų skelbimų be žvaigždučių. Pirmas 2 savaites nepirk, kad matytum, kiek peržiūrų ateina be jų.
-- TODO: geriausia paros valanda įkelti. Patikimų duomenų neradau; pasižymėk pagal savo skambučius.
-
-| Data | Skelbimas | Tekstas | Peržiūros | Skambučiai |
-|---|---|---|---|---|
-| | diagnostika | A | | |
-| | patikra | A | | |
-
-Šaltiniai: [Skelbiu pardavėjo sąlygos](https://www.skelbiu.lt/taisykles/pardavejo-salygos), [Skelbiu DUK](https://www.skelbiu.lt/duk.html).
+Šaltinis: [Skelbiu pardavėjo sąlygos](https://www.skelbiu.lt/taisykles/pardavejo-salygos).

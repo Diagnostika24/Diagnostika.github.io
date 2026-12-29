@@ -24,13 +24,13 @@ Kauno puslapių pavadinimai, aprašymai, antraštės, tekstai, kainos ir adresai
 
 Keičiant kainą, pakeisti visur:
 
-1. `vilnius/index.html`: viršuje, prie trumpos ir pilnos patikros, lentelėje „Kainos Vilniuje“ ir duomenyse (`offers`).
+1. `vilnius/index.html`: skaičiuoklėje (`data-price` ir matomas tekstas), kainų kortelėse, patikros aprašyme ir duomenyse (`offers`).
 2. `llms.txt`, skyrius „Vilnius“.
-3. Skelbiu skelbimų kainos laukelis.
+3. Bendro Skelbiu skelbimo tekstas (`SKELBIU-VILNIUS.md`).
 
 ## 2. Prieš kėlimą
 
-- [ ] Užpildytos visos TODO kainos.
+- [x] Vilniaus kainos įrašytos: diagnostika 35 €, trumpa patikra 50 €, pilna 99 €, atvykimas 35 €/val. Kitos skaičiuoklės kainos išvestos iš Kauno kainų ir 35 €/val., suapvalintos iki 5 €.
 - [ ] [Search Console](https://search.google.com/search-console): „Performance“ → laikotarpis 28 dienos → „Export“. Tą patį padaryti su 3 mėnesių laikotarpiu. Failus pasilikti: tai Kauno atskaitos taškas.
 - [ ] GitHub → repo „Settings“ → „Pages“ → pažymėti „Enforce HTTPS“. Dabar `http://diagnostika24.lt` nenukreipia į `https`.
 
@@ -87,11 +87,11 @@ Vilniaus žemėlapio rezultatuose aukštai būti nesitikėti: Google vertina ats
 
 Jei Kauno užklausų paspaudimai ir pozicijos pastebimai krenta dvi savaites iš eilės, pirmiausia nuimti Vilniaus nuorodas iš Kauno puslapių ir stebėti dar dvi savaites. Per šventes paieškų paprastai mažiau, todėl lyginti panašias savaites.
 
-Google Analytics Vilniaus veiksmai atskirti: įvykiai `skambutis`, `sms` ir `uzklausa` su `vieta = vilnius`.
+Google Analytics Vilniaus veiksmai atskirti: įvykiai `skambutis`, `sms` ir `skaiciuokle_uzsakymas` su `vieta = vilnius`.
 
 ## 6. Kaip atšaukti
 
-`git revert` visiems Vilniaus pakeitimams ir `git push`. Tada iš Google profilio pašalinti Vilniaus sritis ir išjungti Vilniaus skelbimus.
+`git revert` visiems Vilniaus pakeitimams ir `git push`. Tada iš Google profilio pašalinti Vilniaus sritis ir grąžinti ankstesnį Skelbiu tekstą.
 
 ## Šaltiniai
 

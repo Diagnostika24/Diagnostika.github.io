@@ -59,10 +59,11 @@ MENIU_PUSLAPIAI = ["index.html", "atvejai.html", "patikra-pries-pirkima.html", "
 MENIU_NUORODOS = {
     "vilnius/index.html": {
         "/#paslaugos": "#paslaugos",
-        "/#skaiciuokle": "#kainos",
+        "/#skaiciuokle": "#skaiciuokle",
         "/patikra-pries-pirkima.html": "#patikra",
         "/#zona": "#zona",
-        "/#kontaktai": "#registracija",
+        "/#kontaktai": "#kontaktai",
+        "/#atsiliepimai": "#atsiliepimai",
     },
 }
 
