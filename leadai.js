@@ -5,7 +5,8 @@
   var RAKTAS = 'd24-svetaine-7k2p';
   var FORMOS = {
     contactForm: { vardas: 'name', nr: 'phone', auto: 'car', paslauga: 'service', zinute: 'message', puslapis: 'Pagrindinis' },
-    'order-form': { nr: 'telefonas', skelbimas: 'skelbimas', zinute: 'zinute', paslauga: 'Patikra prieš pirkimą', puslapis: 'Patikra prieš pirkimą' }
+    'order-form': { nr: 'telefonas', skelbimas: 'skelbimas', zinute: 'zinute', paslauga: 'Patikra prieš pirkimą', puslapis: 'Patikra prieš pirkimą' },
+    'vilnius-form': { nr: 'telefonas', auto: 'automobilis', paslauga: 'paslauga', skelbimas: 'skelbimas', zinute: 'zinute', puslapis: 'Vilnius' }
   };
   document.addEventListener('submit', function (e) {
     var f = e.target, map = f && FORMOS[f.id];

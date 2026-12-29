@@ -52,9 +52,19 @@ BLOGAS = os.path.join(SAKNIS, "blogas")
 SVETAINE = "https://diagnostika24.lt"
 
 # Statiniai puslapiai sitemap'ui
-PUSLAPIAI = ["/", "/patikra-pries-pirkima.html", "/atvejai.html"]
+PUSLAPIAI = ["/", "/patikra-pries-pirkima.html", "/atvejai.html", "/vilnius/"]
 # Puslapiai, kuriuose meniu įterpiamas tarp <!-- MENIU --> ir <!-- /MENIU -->
-MENIU_PUSLAPIAI = ["index.html", "atvejai.html", "patikra-pries-pirkima.html"]
+MENIU_PUSLAPIAI = ["index.html", "atvejai.html", "patikra-pries-pirkima.html", "vilnius/index.html"]
+# Vilniaus puslapyje tie patys meniu punktai veda į jo paties blokus, kad lankytojas nepatektų į Kauno kainas
+MENIU_NUORODOS = {
+    "vilnius/index.html": {
+        "/#paslaugos": "#paslaugos",
+        "/#skaiciuokle": "#kainos",
+        "/patikra-pries-pirkima.html": "#patikra",
+        "/#zona": "#zona",
+        "/#kontaktai": "#registracija",
+    },
+}
 
 PASKELBTI = set()  # paskelbtų straipsnių adresai (pildoma generuojant)
 
@@ -198,10 +208,13 @@ def atnaujinti_meniu():
     m = meniu()
     for p in MENIU_PUSLAPIAI:
         kel = os.path.join(SAKNIS, p)
+        pm = m
+        for is_, i in MENIU_NUORODOS.get(p, {}).items():
+            pm = pm.replace(f'href="{is_}"', f'href="{i}"')
         with open(kel, encoding="utf-8", newline="") as f:
             t = f.read()
         naujas, n = re.subn(r"<!-- MENIU -->.*?<!-- /MENIU -->",
-                            lambda _: "<!-- MENIU -->\n" + m + "\n<!-- /MENIU -->", t, count=1, flags=re.S)
+                            lambda _: "<!-- MENIU -->\n" + pm + "\n<!-- /MENIU -->", t, count=1, flags=re.S)
         if n and naujas != t:
             with open(kel, "w", encoding="utf-8", newline="") as f:
                 f.write(naujas)
